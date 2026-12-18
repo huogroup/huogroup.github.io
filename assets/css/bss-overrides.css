@@ -62,6 +62,10 @@
   margin-left: 0rem !important;
 }
 
+.ml-2 {
+  margin-left: 0.5rem !important;
+}
+
 .ml-auto {
   margin-left: auto !important;
 }
@@ -92,6 +96,10 @@
 
 .pb-0 {
   padding-bottom: 0rem !important;
+}
+
+.pb-1 {
+  padding-bottom: 0.25rem !important;
 }
 
 .pb-2 {
